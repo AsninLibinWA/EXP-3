@@ -47,42 +47,42 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="1920" height="1080" alt="XNOR" src="https://github.com/user-attachments/assets/83d4804f-1e65-4723-9391-fa976b91a1e6" />
+<img width="410" height="1600" alt="image" src="https://github.com/user-attachments/assets/038343a6-4f4e-4e5c-af1f-1e20ff773311" />
+
 
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="532" height="1600" alt="image" src="https://github.com/user-attachments/assets/d6fc3171-6ba3-40f4-ab7e-3a304ffb2f6d" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 |p1 |p1 |ON |
-| 2 | p2|p2 |ON |
-| 3 | p1|p2 |OFF |
-| 4 | p2| p1|OFF |
+
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-<img width="1920" height="1080" alt="XOR" src="https://github.com/user-attachments/assets/d89b2ae8-6de7-4f87-87a9-39901b452dd4" />
+<img width="385" height="1600" alt="image" src="https://github.com/user-attachments/assets/2e14776a-d921-4a4f-abc7-85a9be6808c6" />
+
 
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/5fc85830-4dd7-4cf3-8b3d-d6c11b8c2bb6" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | p1|p1 |OFF |
-| 2 | p2|p2 |OFF |
-| 3 | p1|p2 |ON |
-| 4 | p2|p1 |ON |
+PROTEUS SIMULATION :
+Direct connection:
 
+
+<img width="1920" height="1080" alt="XNOR" src="https://github.com/user-attachments/assets/76b95970-7818-4704-b7a7-fc6570dfe019" />
+
+
+
+Cross onnection:
+<img width="1920" height="1080" alt="XOR" src="https://github.com/user-attachments/assets/21151f79-fb15-47d7-b696-5e1067bce736" />
 
 
 
